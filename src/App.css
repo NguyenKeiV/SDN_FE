@@ -1,0 +1,102 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Card hover effects */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Form check hover for quiz options */
+.form-check {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form-check:hover {
+  background-color: #f8f9fa;
+}
+
+.form-check-input:checked ~ .form-check-label {
+  font-weight: bold;
+}
+
+/* Table responsive improvements */
+.table th {
+  white-space: nowrap;
+}
+
+/* Loading spinner center */
+.spinner-container {
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Result page animations */
+.display-1 {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Button groups */
+.btn-group .btn {
+  margin: 0 2px;
+}
+
+/* Modal improvements */
+.modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Badge spacing */
+.badge {
+  margin: 2px;
+}
+
+/* Navbar improvements */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Progress bar */
+.progress {
+  height: 8px;
+}
+
+/* Question card in quiz taking */
+.form-check {
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border: 2px solid #dee2e6;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.form-check:hover {
+  border-color: #0d6efd;
+  background-color: #f8f9fa;
+}
+
+.form-check-input:checked ~ .form-check-label {
+  color: #0d6efd;
+}
